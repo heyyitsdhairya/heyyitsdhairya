@@ -4,7 +4,7 @@ Final-year **B.Tech ICT** student at **PDEU ('27)** focused on **Software Engine
 
 - 🔭 Building full-stack, distributed, NLP, and optimization systems using **Python, TypeScript, FastAPI, React, Next.js, Kafka, and Docker**
 - 🌐 **Portfolio:** [heyyitsdhairya.github.io/Portfolio](https://heyyitsdhairya.github.io/Portfolio/)
-- 💼 **LinkedIn:** [linkedin.com/in/dhairyashah09](https://www.linkedin.com/in/dhairyashah09)
+- 💼 **LinkedIn:** [linkedin.com/in/dhairyashah09](https://linkedin.com/in/dhairyashah09)
 - 📫 **Email:** [shahdhairya763@gmail.com](mailto:shahdhairya763@gmail.com)
 
 ---
@@ -26,4 +26,4 @@ Final-year **B.Tech ICT** student at **PDEU ('27)** focused on **Software Engine
 | **Subscription Tracker System** | Full-stack subscription & spend-analytics platform (Next.js, TypeScript, Express, MongoDB, Firebase Auth, JWT) | [Repo](https://github.com/heyyitsdhairya/subscription-tracker-system) |
 | **VeroLab Pathology LIMS** | End-to-end pathology lab management system (Angular, Spring Boot, Spring Data JPA, MySQL) | [Repo](https://github.com/heyyitsdhairya/VeroLab-Pathology-LIMS) |
 | **CogniMail (Email NLP Suite)** | Offline NLP pipeline for email classification, urgency scoring, summarization, entity extraction, and action items | [Repo](https://github.com/heyyitsdhairya/Cognitive-Email-Intelligence) |
-| **Developer Portfolio** | Personal portfolio showcasing engineering projects, internships, and skills | [Live Site](https://heyyitsdhairya.github.io/Portfolio/) · [Repo](https://github.com/heyyitsdhairya/Portfolio) |
+| **Necromancer's Cookbook** | Dark fantasy alchemy & strategy game built with React, Vite, Web Audio API, and DreamLayer GenAI APIs (Game Jam 2026) | [Play on itch.io](https://dhairya-09.itch.io/necromancers-cookbook) · [Repo](https://github.com/heyyitsdhairya/Necromancers-Cookbook) |
