@@ -1,16 +1,29 @@
-## Hi there 👋
+### Hi, I'm Dhairya Shah 👋
 
-<!--
-**heyyitsdhairya/heyyitsdhairya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year **B.Tech ICT** student at **PDEU ('27)** focused on **Software Engineering, Full-Stack Development, and Backend Systems**. Previously interned as a **Full Stack Developer** at AxisTechnolabs and **Android Developer** at CREART Solution.
 
-Here are some ideas to get you started:
+- 🔭 Building full-stack, distributed, and optimization systems using **Python, TypeScript, FastAPI, React, Next.js, Kafka, and Docker**
+- 🌐 **Portfolio:** [heyyitsdhairya.github.io/Portfolio](https://heyyitsdhairya.github.io/Portfolio/)
+- 💼 **LinkedIn:** [linkedin.com/in/dhairyashah09](https://linkedin.com/in/dhairyashah09)
+- 📫 **Email:** [shahdhairya763@gmail.com](mailto:shahdhairya763@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Core Tech Stack
+- **Languages:** Python, TypeScript, JavaScript (ES6+), Java, SQL, Dart, PHP
+- **Backend:** FastAPI, Node.js, Express.js, Spring Boot, RESTful APIs, JWT Auth
+- **Frontend:** React.js, Next.js, Angular, Tailwind CSS, HTML5, CSS
+- **Databases & Streaming:** MongoDB, MySQL, Firebase, Apache Kafka, Hadoop (HDFS, MapReduce)
+- **DevOps & Tools:** Docker, Git, GitHub, Postman, Linux / Bash
+
+---
+
+### Featured Projects
+| Project | Description | Links |
+| :--- | :--- | :--- |
+| **ArenaIQ** | Sports venue booking & demand intelligence platform (Lambda Architecture with FastAPI, Kafka, Hadoop & Docker) | [Live Demo](https://heyyitsdhairya.github.io/ArenaIQ/) · [Repo](https://github.com/heyyitsdhairya/ArenaIQ) |
+| **AI Timetable Generator** | Constraint-based college timetable engine using Python Genetic Algorithms (`0 hard conflicts`) + React & Express | [Repo](https://github.com/heyyitsdhairya/AI-Timetable_Generator) |
+| **Subscription Tracker System** | Full-stack subscription & spend-analytics platform (Next.js, TypeScript, Express, MongoDB, Firebase Auth) | [Repo](https://github.com/heyyitsdhairya/subscription-tracker-system) |
+| **VeroLab Pathology LIMS** | End-to-end pathology lab management system (Angular, Spring Boot, Spring Data JPA, MySQL) | [Repo](https://github.com/heyyitsdhairya/VeroLab-Pathology-LIMS) |
+| **Mini Shell Terminal** | Tkinter-based GUI shell simulator written in Python | [Repo](https://github.com/heyyitsdhairya/Mini-Shell-Terminal) |
+| **Developer Portfolio** | Personal portfolio showcasing engineering projects, internships, and skills | [Live Site](https://heyyitsdhairya.github.io/Portfolio/) · [Repo](https://github.com/heyyitsdhairya/Portfolio) |
